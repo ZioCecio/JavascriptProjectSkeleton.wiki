@@ -1,1 +1,1 @@
-![Diagramma delle classi](https://imgur.com/ijiFGae)
+![](https://i.imgur.com/ijiFGae.jpeg)
