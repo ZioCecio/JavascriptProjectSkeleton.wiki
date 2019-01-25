@@ -1,4 +1,3 @@
-# User story
 * Come utente voglio poter visualizzare tutte le informazioni relative ad un pokémon.
 * Come utente voglio potermi "muovere" e scorrere a piacimento le diverse pagine del pokédex.
 * Come utente voglio avere la possibilità di creare una squadra personalizzata ed adatta ai miei "bisogni".
