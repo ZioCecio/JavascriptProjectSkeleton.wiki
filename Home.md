@@ -1,1 +1,1 @@
-Per scorrere nella wiki usa il menù a destra
+Per scorrere nella wiki usa il menù a destra.
