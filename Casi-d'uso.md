@@ -1,1 +1,1 @@
-![Casi d'uso](https://imgur.com/HsL2OYN)
+(https://imgur.com/HsL2OYN)
